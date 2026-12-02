@@ -1,5 +1,9 @@
 # 🕹️ How to Use
 
+- **Install APP from =>  [ Live App](https://github.com/MedMemory-AI/frontend-app/releases/latest)**
+
+---
+
 ![Home Page](../assets/app_homePage.png)
 
 ---
